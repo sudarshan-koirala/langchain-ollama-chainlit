@@ -12,6 +12,9 @@ __pycache__/
 # Chainlit
 .chainlit
 
+# Claude Code
+.claude/*
+
 # Distribution / packaging
 .Python
 build/
